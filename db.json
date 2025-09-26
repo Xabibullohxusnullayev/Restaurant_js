@@ -1,0 +1,54 @@
+{
+  "offers": [
+    {
+      "src": "./img/offer1.png",
+      "alt": "offer1",
+      "title": "Offer 1",
+      "descr": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "discount": 100,
+      "sale": 85
+    },
+    {
+      "src": "./img/offer2.png",
+      "alt": "offer2",
+      "title": "Offer 2",
+      "descr": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "discount": 85,
+      "sale": 65
+    },
+    {
+      "src": "./img/offer3.png",
+      "alt": "offer3",
+      "title": "Offer 3",
+      "descr": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "discount": 65,
+      "sale": 45
+    }
+  ],
+  "dayTimes": [
+    {
+      "src": "./img/breckfastIcon.png",
+      "alt": "breakfast",
+      "title": "Nonushta",
+      "descr": "8:00 am to 10:00 am"
+    },
+    {
+      "src": "./img/lunchIcon.png",
+      "alt": "lunch",
+      "title": "Lunch",
+      "descr": "1:00 pm to 4:00 pm"
+    },
+    {
+      "src": "./img/dinnerIcon.png",
+      "alt": "dinner",
+      "title": "dinner",
+      "descr": "8:00 pm to 10:00 pm"
+    },
+    {
+      "src": "./img/dessertIcon.png",
+      "alt": "dessert",
+      "title": "Dessert",
+      "descr": "All Day"
+    }
+  ]
+}
